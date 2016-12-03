@@ -1,10 +1,24 @@
 Please take into account that this current list is **_not_** up to date.
 
 ## Summary
+* [[Introduction to tiers|List-of-items#introduction-to-tiers]]
 * [[Tier 1|List-of-items#tier-1]]
 * [[Tier 2|List-of-items#tier-2]]
 * [[Tier 3|List-of-items#tier-3]]
 * [[Tier 4|List-of-items#tier-4]]
+
+***
+
+## Introduction to tiers
+[[To summary ↑|List-of-items#summary]]
+
+Tiers are a very basic concept.
+
+The lowest tier is tier 1.
+For items from tier 1 you don't need any other items.
+For items from tier 2 you only need items from tier 1.
+For items from tier 3 you need at least 1 item from tier 2 and the other item is from tier 2 or lower.
+This goes on until the last tier (currently tier 4).
 
 ***
 
