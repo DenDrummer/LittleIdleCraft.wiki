@@ -1,11 +1,17 @@
-Please take into account that this current list is **_not_** up to date.
-
 ## Summary
+* [[Summary|List-of-items#summary]]
+* [[Warning|List-of-items#warning]]
 * [[Introduction to tiers|List-of-items#introduction-to-tiers]]
 * [[Tier 1|List-of-items#tier-1]]
 * [[Tier 2|List-of-items#tier-2]]
 * [[Tier 3|List-of-items#tier-3]]
 * [[Tier 4|List-of-items#tier-4]]
+
+***
+
+## Warning
+
+Please take into account that this current list is **_not_** up to date and that this list can change at any moment.
 
 ***
 
