@@ -3,6 +3,8 @@ Please take into account that this current list is **_not_** up to date.
 ## Summary
 * [[Tier 1|List-of-items#tier-1]]
 * [[Tier 2|List-of-items#tier-2]]
+* [[Tier 3|List-of-items#tier-3]]
+* [[Tier 4|List-of-items#tier-4]]
 
 ***
 
@@ -23,3 +25,17 @@ Please take into account that this current list is **_not_** up to date.
 * 6.	Lava
 * 7.	Mud
 * 8.	Steam
+
+***
+
+## Tier 3
+[[To summary ↑|List-of-items#summary]]
+
+* 9.	Stone
+
+***
+
+## Tier 4
+[[To summary ↑|List-of-items#summary]]
+
+* 10.	Metal
