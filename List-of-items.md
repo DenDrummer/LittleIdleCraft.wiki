@@ -1,4 +1,4 @@
-Please take into account that this current list is **not**up to date.
+Please take into account that this current list is **_not_** up to date.
 
 ***
 
