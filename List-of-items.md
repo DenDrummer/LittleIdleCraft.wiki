@@ -5,8 +5,8 @@ Please take into account that this current list is **_not_** up to date.
 ## Tier 1
 
 * 1. Air
-* 2. Earth
-* 3. Fire
++ 2. Earth
+- 3. Fire
 * 4. Water
 
 ***
