@@ -6,3 +6,5 @@ But I can't keep the entire wiki up to date on my own and still manage to progre
 This is why I ask anyone with some extra time to help me out.
 
 I hope you all like the idea and I'm looking forward to making a functioning version!
+
+# **_There's now an actual, more customisable wiki available at <http://little-idle-craft.wikia.com>_**
