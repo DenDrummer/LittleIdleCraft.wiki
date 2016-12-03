@@ -10,8 +10,11 @@ Please take into account that this current list is **_not_** up to date.
 [[To summary ↑|List-of-items#summary]]
 
 \1.	Air
+
 \2.	Earth
+
 \3.	Fire
+
 \4.	Water
 
 ***
