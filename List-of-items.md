@@ -1,8 +1,12 @@
 Please take into account that this current list is **_not_** up to date.
 
+## Summary
+* [[Tier 1|]]
+* [[Tier 2|]]
+
 ***
 
-## Tier 1
+## Tier 1 [[To summary ↑|]]
 
 * 1. Air
 * 2. Earth
@@ -11,7 +15,7 @@ Please take into account that this current list is **_not_** up to date.
 
 ***
 
-## Tier 2
+## Tier 2 [[To summary ↑|]]
 
 * 5. Energy
 * 6. Lava
